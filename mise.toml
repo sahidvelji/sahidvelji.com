@@ -10,6 +10,11 @@ rumdl = "v0.3.10"
 tombi = "1.11.3"
 typos = "1.53.0"
 
+# CI runs on Linux and local work on Apple silicon; ryl and pkl publish no
+# Intel macOS build, so the default platform list cannot be fully locked.
+[settings]
+lockfile_platforms = ["linux-x64", "macos-arm64"]
+
 [tasks.build]
 description = "Build the site into public/"
 run = "hugo --gc --minify"
