@@ -69,21 +69,21 @@ url = "https://github.com/jdx/hk/releases/download/v2.16.0/hk-aarch64-apple-darw
 signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
 
 [[tools.hugo]]
-version = "0.172.2"
+version = "0.172.3"
 backend = "aqua:gohugoio/hugo"
-specifiers = ["0.172.2"]
+specifiers = ["0.172.3"]
 
 [tools.hugo."platforms.linux-x64"]
-checksum = "sha256:8f27e562529248dad36756f6f21a9b9564bf0bfa0e6e1c7157c35c8469e32980"
+checksum = "sha256:b05a8b1bb32e36b4e87e83b9f3ea26ccb1376c52385b9e9b919ddcf4832ad57f"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870897934"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/880151846"
 
 [tools.hugo."platforms.macos-arm64"]
-checksum = "sha256:3d87f2f7ec9583e7a3de74378b1e9d8328c254fe7fed3be2554bc30f288ca9a5"
+checksum = "sha256:c6134da911965a3c6dbddb12be0cc49c8ed778a8768744336a7d693d7d15e10b"
 checksum_source = "mise-versions"
-url = "https://github.com/gohugoio/hugo/releases/download/v0.172.2/hugo_0.172.2_darwin-universal.pkg"
-url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/870898153"
+url = "https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_0.172.3_darwin-universal.pkg"
+url_api = "https://api.github.com/repos/gohugoio/hugo/releases/assets/880152174"
 
 [[tools.jactionlint]]
 version = "2.7.2"
