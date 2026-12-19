@@ -28,7 +28,7 @@ and checks that its message is a conventional commit.
 `hk.pkl` lists the steps;
 tool settings sit beside it
 (`.editorconfig`, `biome.json`, `ryl.toml`, `tombi.toml`,
-`.github/jactionlint.yaml`).
+`typos.toml`, `.github/arbitre.yaml`).
 
 ## Notes
 
