@@ -13,6 +13,13 @@
         "git-submodules"
       ],
       "automerge": false
+    },
+    {
+      "description": "Submodule commits carry no release timestamp, so a minimum release age would hold them back forever.",
+      "matchManagers": [
+        "git-submodules"
+      ],
+      "minimumReleaseAge": null
     }
   ]
 }
